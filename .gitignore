@@ -3,3 +3,6 @@ Recording .mp4
 .vercel
 .DS_Store
 Thumbs.db
+
+.vercel
+.env*
